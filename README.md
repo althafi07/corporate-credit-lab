@@ -1,4 +1,5 @@
 # CreditLab · 企业财务与授信压力测试
+[![Try it live](https://repospin.dev/badge.svg)](https://repospin.dev/r/wkxcsl/corporate-credit-lab)
 
 **把“有利润”与“有钱还债”的差异讲清楚。** 一个面向公司金融学习与作品展示的Python项目：从年度财务数据出发，观察盈利、营运资金和债务结构，模拟压力情景，并生成可追溯的分析备忘录。
 
